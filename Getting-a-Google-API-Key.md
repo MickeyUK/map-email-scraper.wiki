@@ -1,4 +1,4 @@
-1. Go to your [https://console.developers.google.com/](Google API Console).
+1. Go to your [Google Developer Console](https://console.developers.google.com/).
 
 2. Create or edit an existing project that the Map E-Mail Scraper will be associated.
 
