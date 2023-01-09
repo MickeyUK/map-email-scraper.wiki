@@ -22,4 +22,4 @@ When you launch the application for the first time, you will be prompted to ente
 
 [Getting a Google API Key](https://github.com/MickeyUK/map-email-scraper/wiki/getting-a-google-api-key)
 
-[Getting a Hunter.io API Key](https://github.com/MickeyUK/map-email-scraper/wiki/getting-a-google-api-key)
+[Getting a Hunter.io API Key](https://github.com/MickeyUK/map-email-scraper/wiki/getting-a-hunter.io-api-key)
